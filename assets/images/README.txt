@@ -1,0 +1,1 @@
+Bu klasör örnek görseller için ayrıldı. Renk kartları, sayı ikonları veya harf görselleri gibi öğretmenlerin kullanmak istediği materyalleri buraya ekleyebilirsiniz. Dosya adlarını küçük harf ve tire ile (ornek-gorsel.png gibi) adlandırmanız önerilir.

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akıllı Tahta Etkinlikleri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎲 Akıllı Tahta Etkinlikleri</h1>
+    <p>Akıllı tahta ve tablet uyumlu HTML5 oyunları</p>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" aria-label="Etkinlik menüsü">
+      <button type="button" class="menu-button" data-game="sayilar">Sayılar</button>
+      <button type="button" class="menu-button" data-game="renkler">Renkler</button>
+      <button type="button" class="menu-button" data-game="harfler">Harfler</button>
+      <button type="button" class="menu-button" data-game="eslestirme">Eşleştirme</button>
+      <button type="button" class="menu-button" data-game="hafiza">Hafıza Oyunu</button>
+      <button type="button" class="menu-button" data-game="sayicizimi">Sayı Çizimi</button>
+    </nav>
+
+    <main id="gameArea" tabindex="-1" aria-live="polite" aria-label="Etkinlik alanı">
+      <h2>Bir etkinlik seçiniz</h2>
+      <p>Menüden bir oyun seçerek başlayın.</p>
+    </main>
+  </div>
+
+  <footer>
+    <p>Etkinlikler dokunmatik ekranlarda çalışacak şekilde tasarlandı. Tam ekran kullanarak sınıf deneyimini zenginleştirebilirsiniz.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+correct.wav ve wrong.wav dosyaları, etkinliklerde kullanılmak üzere oluşturulmuş örnek geri bildirim sesleridir. Kendi ses dosyalarınızı eklerken aynı dosya adlarını kullanırsanız mevcut kod ek değişiklik olmadan yeni sesleri çalacaktır. Sesler kısa ve 1 MB altında olmalıdır.
